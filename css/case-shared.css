@@ -36,7 +36,7 @@
 .next-case{background:var(--surface);border-radius:16px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;cursor:none;transition:background .2s;text-decoration:none}
 .next-case:hover{background:var(--surface-hover)}
 .next-label{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:8px}
-.next-title{font-family:'Cabinet Grotesk',sans-serif;font-size:22px;font-weight:700;color:var(--text-strong)}
+.next-title{font-family:'Host Grotesk',sans-serif;font-size:22px;font-weight:700;color:var(--text-strong)}
 .next-arrow{font-size:22px;color:var(--text-secondary)}
 
 @media (max-width:900px){

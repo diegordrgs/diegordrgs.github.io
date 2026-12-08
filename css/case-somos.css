@@ -11,7 +11,7 @@
 
 .sidebar-back{display:block}
 
-.case-title{font-family:'Cabinet Grotesk',sans-serif;font-size:62px;font-weight:700;letter-spacing:-.03em;line-height:1.07;color:var(--text-strong);margin-bottom:40px;max-width:680px}
+.case-title{font-family:'Host Grotesk',sans-serif;font-size:62px;font-weight:700;letter-spacing:-.03em;line-height:1.07;color:var(--text-strong);margin-bottom:40px;max-width:680px}
 
 /* HERO IMAGE */
 .case-hero{width:100%;border-radius:16px;overflow:hidden;margin-bottom:40px;background:#5B2D8E;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;position:relative}
@@ -39,7 +39,7 @@
 
 .meta-value{color:var(--text-body-alt)}
 
-.section-title{font-family:'Cabinet Grotesk',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--text-strong);margin-bottom:18px}
+.section-title{font-family:'Host Grotesk',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--text-strong);margin-bottom:18px}
 .section-body{font-size:15px;font-weight:300;line-height:1.85;color:var(--text-body)}
 .section-body p{margin-bottom:14px}
 .section-body p:last-child{margin-bottom:0}
@@ -75,7 +75,7 @@
 /* LEARNINGS */
 .learning-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:24px 0}
 .learning-card{background:var(--surface);border-radius:12px;padding:20px 20px}
-.learning-num{font-family:'Cabinet Grotesk',sans-serif;font-size:32px;font-weight:700;color:var(--accent);margin-bottom:8px;font-style:italic}
+.learning-num{font-family:'Host Grotesk',sans-serif;font-size:32px;font-weight:700;color:var(--accent);margin-bottom:8px;font-style:italic}
 .learning-text{font-size:14px;font-weight:400;color:var(--text-body-alt);line-height:1.5}
 
 @media (max-width:900px){

@@ -1,7 +1,7 @@
 /* ─────────────────────────────────────────────
    Site chrome (v1): pill header + wordmark footer, v2 type
    ───────────────────────────────────────────── */
-:root{--chrome-sans:'TikTok Sans',system-ui,sans-serif;--chrome-pad:48px}
+:root{--chrome-sans:'Host Grotesk',system-ui,sans-serif;--chrome-pad:48px}
 
 /* ── Header ── */
 .site-header{position:relative;z-index:200;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:32px var(--chrome-pad) 0;font-family:var(--chrome-sans)}
@@ -9,7 +9,9 @@
 .nav-links{display:flex;align-items:center;gap:10px}
 .pill{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border:1.5px solid var(--text-strong);border-radius:999px;color:var(--text-strong);font-family:var(--chrome-sans);font-size:18px;line-height:1;letter-spacing:-.01em;white-space:nowrap;text-decoration:none;cursor:none;transition:background .2s,color .2s}
 .pill:hover,.pill[aria-current="page"]{background:var(--text-strong);color:var(--bg)}
-.pill-logo{font-weight:500}
+.site-logo{display:flex;flex-direction:column;color:var(--text-strong);text-decoration:none;line-height:1.05;letter-spacing:-.02em;font-size:22px;white-space:nowrap;cursor:none}
+.site-logo .logo-name{font-weight:700}
+.site-logo .logo-role{font-weight:300}
 .pill-lang{gap:6px;padding:0 16px}
 .pill-lang .lang-option{font-family:var(--chrome-sans);font-size:15px;font-weight:400;letter-spacing:0;color:var(--text-muted)}
 .pill-lang .lang-option.active{color:var(--text-strong);font-weight:600}
@@ -54,7 +56,7 @@
 /* ── Mobile menu (burger) ── */
 .mobile-menu{font-family:var(--chrome-sans)}
 .mobile-menu{padding:16px var(--chrome-pad)}
-.mobile-menu-top .pill-logo{height:36px;padding:0 12px;font-size:14px}
+.mobile-menu-top .site-logo{font-size:18px}
 .mobile-menu-links a{font-family:var(--chrome-sans);font-weight:500;letter-spacing:-.03em;display:inline-flex;align-items:center}
 .mobile-menu-links .ext-icon{width:.55em;height:.55em;margin-left:.2em}
 .mobile-menu-bottom{gap:8px}
