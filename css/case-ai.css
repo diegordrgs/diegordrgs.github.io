@@ -17,7 +17,7 @@
 .process-tool{font-size:11px;padding:2px 8px;border-radius:100px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
 
 /* TOOL CARDS */
-.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}
 .tool-card{background:var(--surface);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .tool-card--past{opacity:.7}
 .tool-name{font-family:'Host Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--text-strong)}
@@ -53,7 +53,7 @@
 @media (max-width:900px){
   .case-statement{font-size:21px}
   .process-strip{grid-template-columns:1fr 1fr}
-  .tool-grid{grid-template-columns:1fr}
+  .tool-grid{grid-template-columns:1fr 1fr}
   .compare{grid-template-columns:1fr}
   .use-table th:nth-child(3),.use-table td:nth-child(3){display:none}
 }
