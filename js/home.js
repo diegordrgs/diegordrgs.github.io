@@ -55,8 +55,8 @@ if(canvas){
   const rot=document.getElementById('heroRotator');
   if(!rot)return;
   const words={
-    pt:['startups','unicórnios','B2B','edtechs','marketplaces'],
-    en:['startups','unicorns','B2B','edtechs','marketplaces'],
+    pt:['startups','unicórnios','SaaS B2B','edtechs','marketplaces'],
+    en:['startups','unicorns','B2B SaaS','edtechs','marketplaces'],
   };
   let lang=document.documentElement.lang==='en'?'en':'pt',i=0;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
