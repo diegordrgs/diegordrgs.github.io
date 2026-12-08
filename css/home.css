@@ -47,11 +47,6 @@
 .fact-emoji{font-size:1.05em;line-height:1}
 @media (max-width:640px){.pf-hero-facts{flex-direction:column;gap:10px;font-size:18px;margin-top:32px}}
 
-.pf-hero.is-center{align-items:center;text-align:center}
-.pf-hero.is-center .pf-hero-title{margin:0 auto;text-wrap:balance}
-.pf-hero.is-center .pf-hero-facts{justify-content:center}
-@media (max-width:640px){.pf-hero.is-center .pf-hero-facts{flex-direction:row;justify-content:center;gap:8px 20px}}
-
 .cienty-hl{color:var(--accent)}
 
 .pf-divider{border:none;border-top:1px solid var(--border)}

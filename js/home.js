@@ -82,5 +82,3 @@ if(canvas){
   window.onLangChange=l=>{if(prev)prev(l);lang=l==='en'?'en':'pt';show(words[lang][i],false)};
 })();
 
-// Simulação: ?hero=center centraliza o título e os tópicos
-if(new URLSearchParams(location.search).get('hero')==='center'){const h=document.querySelector('.pf-hero');if(h)h.classList.add('is-center')}
