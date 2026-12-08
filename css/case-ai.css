@@ -2,7 +2,7 @@
 :root{--todo-bg:#fffbeb;--todo-border:#f59e0b;--todo-text:#92400e}
 :root[data-theme="dark"]{--todo-bg:rgba(245,158,11,.1);--todo-border:rgba(245,158,11,.55);--todo-text:#fbbf24}
 
-.case-statement{font-family:'Cabinet Grotesk',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.3;color:var(--text-strong);margin-top:32px;padding-left:20px;border-left:3px solid var(--accent)}
+.case-statement{font-family:'Host Grotesk',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.3;color:var(--text-strong);margin-top:32px;padding-left:20px;border-left:3px solid var(--accent)}
 
 /* TO-FILL NOTES (remove once the content is written) */
 .todo-note{margin:24px 0;padding:14px 18px;border:1px dashed var(--todo-border);border-radius:10px;background:var(--todo-bg);font-size:13px;line-height:1.6;color:var(--todo-text)}
@@ -20,7 +20,7 @@
 .tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}
 .tool-card{background:var(--surface);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .tool-card--past{opacity:.7}
-.tool-name{font-family:'Cabinet Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--text-strong)}
+.tool-name{font-family:'Host Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--text-strong)}
 .tool-label{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
 .tool-uses{font-size:13px;font-weight:300;line-height:1.6;color:var(--text-body-alt)}
 
@@ -43,7 +43,7 @@
 /* STATS */
 .stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}
 .stat-item{background:var(--surface);border-radius:12px;padding:20px}
-.stat-value{font-family:'Cabinet Grotesk',sans-serif;font-size:40px;font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--accent)}
+.stat-value{font-family:'Host Grotesk',sans-serif;font-size:40px;font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--accent)}
 .stat-label{margin-top:10px;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
 
 .img-placeholder{border:1px dashed var(--border-light);padding:24px;text-align:center}

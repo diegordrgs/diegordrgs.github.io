@@ -160,14 +160,3 @@
     copy(b.dataset.email).then(function(){done(true)},function(){done(false)});
   });
 })();
-
-(function(){
-  // Avatar fixo no canto inferior direito
-  const wrap=document.createElement('div');
-  wrap.className='site-avatar';
-  wrap.setAttribute('aria-hidden','true');
-  const img=document.createElement('img');
-  img.src='images/avatar.gif';img.alt='';img.decoding='async';
-  wrap.appendChild(img);
-  document.body.appendChild(wrap);
-})();
