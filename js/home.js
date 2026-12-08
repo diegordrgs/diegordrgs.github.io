@@ -69,19 +69,22 @@ if(canvas){
     words[lang].forEach(w=>{sizer.textContent=label(w);const wd=sizer.getBoundingClientRect().width;if(wd>max){max=wd;best=w}});
     sizer.textContent=label(best);
   }
+  let curEl=null;
   function show(text,animate){
-    const cur=rot.querySelector('.ht-rotator-word.is-in');
+    // remove qualquer palavra que não seja a atual (evita acúmulo quando a
+    // aba fica em segundo plano e as animações não chegam a rodar)
+    rot.querySelectorAll('.ht-rotator-word').forEach(w=>{if(w!==curEl)w.remove()});
+    const cur=curEl;
     const next=document.createElement('span');
     next.className='ht-rotator-word';next.textContent=label(text);
-    rot.appendChild(next);
-    if(!animate||reduce){rot.querySelectorAll('.ht-rotator-word').forEach(w=>w!==next&&w.remove());next.classList.add('is-in');return}
-    requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      if(cur){cur.classList.remove('is-in');cur.classList.add('is-out');setTimeout(()=>cur.remove(),320)}
-      next.classList.add('is-in');
-    }));
+    rot.appendChild(next);curEl=next;
+    if(!animate||reduce||document.hidden){if(cur)cur.remove();next.classList.add('is-in');return}
+    next.getBoundingClientRect(); // força o estado inicial antes da transição
+    if(cur){cur.classList.remove('is-in');cur.classList.add('is-out')}
+    next.classList.add('is-in');
   }
   reserve();show(words[lang][0],false);
-  setInterval(()=>{i=(i+1)%words[lang].length;show(words[lang][i],true)},800);
+  setInterval(()=>{if(document.hidden)return;i=(i+1)%words[lang].length;show(words[lang][i],true)},800);
   document.fonts&&document.fonts.ready.then(reserve);
   const prev=window.onLangChange;
   window.onLangChange=l=>{if(prev)prev(l);lang=l==='en'?'en':'pt';reserve();show(words[lang][i],false)};

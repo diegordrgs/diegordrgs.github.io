@@ -46,13 +46,21 @@
 .fact-emoji{font-size:1.05em;line-height:1}
 @media (max-width:640px){.pf-hero-facts{flex-direction:column;gap:10px;font-size:18px;margin-top:32px}}
 
+.pf-hero-down{position:absolute;left:0;bottom:40px;display:inline-flex;width:40px;height:40px;color:var(--text-strong);cursor:none;animation:heroDown 2s ease-in-out infinite}
+.pf-hero-down svg{width:100%;height:100%}
+@keyframes heroDown{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){.pf-hero-down{animation:none}}
+@media (max-width:640px){.pf-hero-down{bottom:24px;width:32px;height:32px}}
+
 .cienty-hl{color:var(--accent)}
 
 .pf-divider{border:none;border-top:1px solid var(--border)}
 
 .pf-work{padding:32px 0 88px}
-.pf-work-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
-.pf-work-label{margin:0;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+.pf-work-header{display:flex;align-items:baseline;justify-content:space-between;margin:16px 0 32px}
+.pf-work-title{margin:0;display:flex;align-items:center;gap:.2em;font-size:clamp(30px,4.6vw,58px);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:var(--text-strong)}
+.pf-work-arrow{width:.82em;height:.82em;flex:none}
+#work{scroll-margin-top:24px}
 .pf-work-more{font-size:13px;color:var(--text-secondary);text-decoration:none;transition:color .2s;cursor:none}
 .pf-work-more:hover{color:var(--text)}
 
