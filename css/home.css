@@ -8,7 +8,7 @@
 .wrap{width:100%;padding:0 48px}
 
 .pf-hero{position:relative;min-height:calc(100svh - 62px);padding:64px 0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left}
-.pf-hero-title{font-family:'Host Grotesk',sans-serif;font-size:clamp(36px,5.2vw,90px);font-weight:700;line-height:1.12;letter-spacing:-.03em;color:var(--text);max-width:17em;margin:0;text-wrap:pretty}
+.pf-hero-title{font-family:'Host Grotesk',sans-serif;font-size:clamp(32px,4.7vw,80px);font-weight:700;line-height:1.12;letter-spacing:-.03em;color:var(--text);max-width:17em;margin:0;text-wrap:pretty}
 .ht-serif{font:inherit;letter-spacing:inherit}
 .ht-img{display:inline-block;width:1.45em;height:.92em;object-fit:cover;border-radius:.14em;vertical-align:middle;margin:0 .04em;transform:translateY(-.06em) rotate(var(--r,0deg));box-shadow:0 .06em .2em rgba(0,0,0,.14);transition:transform .45s cubic-bezier(0.34,1.4,0.64,1)}
 .ht-img-2{--r:2.5deg}
@@ -47,6 +47,11 @@
 .fact-emoji{font-size:1.05em;line-height:1}
 @media (max-width:640px){.pf-hero-facts{flex-direction:column;gap:10px;font-size:18px;margin-top:32px}}
 
+.pf-hero.is-center{align-items:center;text-align:center}
+.pf-hero.is-center .pf-hero-title{margin:0 auto;text-wrap:balance}
+.pf-hero.is-center .pf-hero-facts{justify-content:center}
+@media (max-width:640px){.pf-hero.is-center .pf-hero-facts{flex-direction:row;justify-content:center;gap:8px 20px}}
+
 .cienty-hl{color:var(--accent)}
 
 .pf-divider{border:none;border-top:1px solid var(--border)}
@@ -79,7 +84,7 @@
   .menu-toggle{display:flex}
   .wrap{padding:0 20px}
   .pf-hero{min-height:calc(100svh - 58px);padding:40px 0}
-  .pf-hero-title{font-size:clamp(34px,10.5vw,64px)}
+  .pf-hero-title{font-size:clamp(30px,9vw,56px)}
   .pf-hero-sub{max-width:100%}
   .pf-hero-sub-lg{font-size:19px}
   .pf-grid{display:flex;flex-direction:column;align-items:stretch;gap:48px}
