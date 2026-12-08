@@ -51,34 +51,39 @@ if(canvas){
 }
 
 (function(){
-  // Palavra rotativa do título
+  // Palavra rotativa do título. O espaço é reservado para a palavra mais
+  // larga, então o resto do título nunca se move; só a palavra troca.
   const rot=document.getElementById('heroRotator');
   if(!rot)return;
   const words={
     pt:['startups','unicórnios','SaaS B2B','edtechs','marketplaces'],
     en:['startups','unicorns','B2B SaaS','edtechs','marketplaces'],
   };
+  const sizer=rot.querySelector('.ht-rotator-sizer');
   let lang=document.documentElement.lang==='en'?'en':'pt',i=0;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const sizer=rot.querySelector('.ht-rotator-sizer');
-  function measure(el){rot.style.width=el.getBoundingClientRect().width+'px';sizer.textContent=el.textContent}
+  const label=w=>w+'.';
+  function reserve(){
+    // coloca no sizer a palavra mais larga do idioma atual
+    let best='',max=0;
+    words[lang].forEach(w=>{sizer.textContent=label(w);const wd=sizer.getBoundingClientRect().width;if(wd>max){max=wd;best=w}});
+    sizer.textContent=label(best);
+  }
   function show(text,animate){
-    const cur=rot.querySelector('.is-in');
+    const cur=rot.querySelector('.ht-rotator-word.is-in');
     const next=document.createElement('span');
-    next.className='ht-rotator-word';next.textContent=text;
+    next.className='ht-rotator-word';next.textContent=label(text);
     rot.appendChild(next);
-    measure(next);
     if(!animate||reduce){rot.querySelectorAll('.ht-rotator-word').forEach(w=>w!==next&&w.remove());next.classList.add('is-in');return}
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      if(cur){cur.classList.remove('is-in');cur.classList.add('is-out');setTimeout(()=>cur.remove(),550)}
+      if(cur){cur.classList.remove('is-in');cur.classList.add('is-out');setTimeout(()=>cur.remove(),420)}
       next.classList.add('is-in');
     }));
   }
-  show(words[lang][0],false);
-  setInterval(()=>{i=(i+1)%words[lang].length;show(words[lang][i],true)},2200);
-  addEventListener('resize',()=>{const c=rot.querySelector('.is-in');if(c)measure(c)});
-  document.fonts&&document.fonts.ready.then(()=>{const c=rot.querySelector('.is-in');if(c)measure(c)});
+  reserve();show(words[lang][0],false);
+  setInterval(()=>{i=(i+1)%words[lang].length;show(words[lang][i],true)},1600);
+  document.fonts&&document.fonts.ready.then(reserve);
   const prev=window.onLangChange;
-  window.onLangChange=l=>{if(prev)prev(l);lang=l==='en'?'en':'pt';show(words[lang][i],false)};
+  window.onLangChange=l=>{if(prev)prev(l);lang=l==='en'?'en':'pt';reserve();show(words[lang][i],false)};
 })();
 
