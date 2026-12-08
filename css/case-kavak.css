@@ -9,7 +9,7 @@
 #pesquisa .method-item{align-items:flex-start}
 #pesquisa .method-num{margin-top:2px}
 #pesquisa .method-name strong{display:block;font-weight:500;color:var(--text-strong)}
-#pesquisa .method-name small{display:block;margin-top:4px;font-size:13px;font-weight:300;line-height:1.5;color:var(--text-secondary)}
+#pesquisa .method-name small{display:block;margin-top:4px;font-size:13px;font-weight:400;line-height:1.5;color:var(--text-secondary)}
 
 @media (max-width:640px){.case-hero--kavak .case-hero-badge{display:none}}
 

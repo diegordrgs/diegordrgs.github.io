@@ -9,12 +9,12 @@
 
 .case-hero{width:100%;border-radius:16px;overflow:hidden;margin-bottom:40px;background:linear-gradient(135deg,#f5a623 0%,#e88fb3 50%,#b8a9e8 100%);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}
 .case-hero p{font-size:22px;font-weight:600;color:rgba(255,255,255,.92);letter-spacing:-.02em}
-.case-hero span{font-size:13px;color:rgba(255,255,255,.7);font-weight:300;margin-top:6px;display:block;text-align:center}
+.case-hero span{font-size:13px;color:rgba(255,255,255,.7);font-weight:400;margin-top:6px;display:block;text-align:center}
 
 .meta-value{color:var(--text-body)}
 
 .section-title{font-family:'Host Grotesk',sans-serif;font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.25;color:var(--text-strong);margin-bottom:18px}
-.section-body{font-size:15px;font-weight:300;line-height:1.85;color:var(--text-body);max-width:540px}
+.section-body{font-size:15px;font-weight:400;line-height:1.85;color:var(--text-body);max-width:540px}
 .section-body p{margin-bottom:14px}
 .section-body p:last-child{margin-bottom:0}
 

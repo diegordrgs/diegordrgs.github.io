@@ -22,7 +22,7 @@
 .tool-card--past{opacity:.7}
 .tool-name{font-family:'Host Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--text-strong)}
 .tool-label{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
-.tool-uses{font-size:13px;font-weight:300;line-height:1.6;color:var(--text-body-alt)}
+.tool-uses{font-size:13px;font-weight:400;line-height:1.6;color:var(--text-body-alt)}
 
 /* BEFORE / AFTER */
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0}
@@ -31,13 +31,13 @@
 .compare-label{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px}
 .compare-col--after .compare-label{color:var(--accent)}
 .compare-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
-.compare-col li{font-size:14px;font-weight:300;line-height:1.55;color:var(--text-body-alt);padding-left:14px;position:relative}
+.compare-col li{font-size:14px;font-weight:400;line-height:1.55;color:var(--text-body-alt);padding-left:14px;position:relative}
 .compare-col li::before{content:"";position:absolute;left:0;top:.65em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.5}
 
 /* WHEN TO USE WHICH */
 .use-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
 .use-table th{text-align:left;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);padding:0 12px 12px 0;border-bottom:1px solid var(--border)}
-.use-table td{padding:14px 12px 14px 0;border-bottom:1px solid var(--border);font-weight:300;color:var(--text-body-alt);vertical-align:top;line-height:1.5}
+.use-table td{padding:14px 12px 14px 0;border-bottom:1px solid var(--border);font-weight:400;color:var(--text-body-alt);vertical-align:top;line-height:1.5}
 .use-table td:first-child{font-weight:500;color:var(--text-strong)}
 
 /* STATS */
