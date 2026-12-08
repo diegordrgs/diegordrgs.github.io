@@ -160,3 +160,18 @@
     copy(b.dataset.email).then(function(){done(true)},function(){done(false)});
   });
 })();
+
+(function(){
+  // Avatar fixo no canto inferior direito. Variantes: original | inverted | white
+  // Teste com ?avatar=inverted ou ?avatar=white
+  const q=new URLSearchParams(location.search).get('avatar');
+  const variant=['original','inverted','white'].includes(q)?q:'original';
+  const wrap=document.createElement('div');
+  wrap.className='site-avatar';
+  wrap.dataset.variant=variant;
+  wrap.setAttribute('aria-hidden','true');
+  const img=document.createElement('img');
+  img.src='images/avatar.gif';img.alt='';img.decoding='async';
+  wrap.appendChild(img);
+  document.body.appendChild(wrap);
+})();
