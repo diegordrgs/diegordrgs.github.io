@@ -75,12 +75,6 @@
 .copy-email.copied::after{opacity:1;transform:translate(-50%,0)}
 
 /* Avatar flutuante (canto inferior direito) */
-.site-avatar{position:fixed;right:24px;bottom:24px;z-index:300;width:88px;height:88px;border-radius:50%;overflow:hidden;background:#000;pointer-events:none;box-shadow:0 0 0 1px var(--border,rgba(0,0,0,.08))}
+.site-avatar{position:fixed;right:24px;bottom:24px;z-index:300;width:88px;height:88px;border-radius:50%;overflow:hidden;background:#070707;border:2px solid #f7eace;pointer-events:none}
 .site-avatar img{display:block;width:100%;height:100%;object-fit:cover;object-position:42% 50%;image-rendering:pixelated}
-/* invertido: fundo branco, pixels escuros (tom azulado da inversão do bege) */
-.site-avatar[data-variant="inverted"]{background:#fff}
-.site-avatar[data-variant="inverted"] img{filter:invert(1)}
-/* branco: fundo branco, pixels pretos neutros */
-.site-avatar[data-variant="white"]{background:#fff}
-.site-avatar[data-variant="white"] img{filter:grayscale(1) invert(1) contrast(1.4)}
 @media (max-width:640px){.site-avatar{width:64px;height:64px;right:16px;bottom:16px}}
