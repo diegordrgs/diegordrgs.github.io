@@ -32,7 +32,7 @@ if(canvas){
     const s=screens[si],w=canvas.width,h=canvas.height,pad=22;
     ctx.fillStyle=s.bg;ctx.fillRect(0,0,w,h);
     ctx.fillStyle=s.accent;ctx.globalAlpha=.08;ctx.fillRect(0,0,w,h);ctx.globalAlpha=1;
-    ctx.fillStyle=s.accent;ctx.font=`600 ${Math.min(w*.052,15)}px 'Cabinet Grotesk',sans-serif`;ctx.fillText(s.label,pad,pad+16);
+    ctx.fillStyle=s.accent;ctx.font=`600 ${Math.min(w*.052,15)}px 'Host Grotesk',sans-serif`;ctx.fillText(s.label,pad,pad+16);
     ctx.fillStyle='#00000012';ctx.fillRect(pad,pad+26,w-pad*2,3);
     ctx.fillStyle=s.accent;ctx.fillRect(pad,pad+26,(w-pad*2)*Math.min(p*1.2,1),3);
     const ih=(h-pad*2-46)/3;
@@ -42,10 +42,42 @@ if(canvas){
       ctx.globalAlpha=ap;
       ctx.fillStyle=s.accent+'18';ctx.beginPath();ctx.roundRect(pad,y,w-pad*2,ih-8,6);ctx.fill();
       ctx.fillStyle=s.accent;ctx.beginPath();ctx.arc(pad+11,y+(ih-8)/2,3,0,Math.PI*2);ctx.fill();
-      ctx.fillStyle='#333';ctx.font=`300 ${Math.min(w*.035,12)}px 'Cabinet Grotesk',sans-serif`;
+      ctx.fillStyle='#333';ctx.font=`300 ${Math.min(w*.035,12)}px 'Host Grotesk',sans-serif`;
       ctx.fillText(it,pad+22,y+(ih-8)/2+4);ctx.globalAlpha=1;
     });
     frame=(frame+1)%180;requestAnimationFrame(draw);
   }
   draw();
 }
+
+(function(){
+  // Palavra rotativa do título
+  const rot=document.getElementById('heroRotator');
+  if(!rot)return;
+  const words={
+    pt:['startups','unicórnios','B2B','edtechs','marketplaces'],
+    en:['startups','unicorns','B2B','edtechs','marketplaces'],
+  };
+  let lang=document.documentElement.lang==='en'?'en':'pt',i=0;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sizer=rot.querySelector('.ht-rotator-sizer');
+  function measure(el){rot.style.width=el.getBoundingClientRect().width+'px';sizer.textContent=el.textContent}
+  function show(text,animate){
+    const cur=rot.querySelector('.is-in');
+    const next=document.createElement('span');
+    next.className='ht-rotator-word';next.textContent=text;
+    rot.appendChild(next);
+    measure(next);
+    if(!animate||reduce){rot.querySelectorAll('.ht-rotator-word').forEach(w=>w!==next&&w.remove());next.classList.add('is-in');return}
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      if(cur){cur.classList.remove('is-in');cur.classList.add('is-out');setTimeout(()=>cur.remove(),550)}
+      next.classList.add('is-in');
+    }));
+  }
+  show(words[lang][0],false);
+  setInterval(()=>{i=(i+1)%words[lang].length;show(words[lang][i],true)},2200);
+  addEventListener('resize',()=>{const c=rot.querySelector('.is-in');if(c)measure(c)});
+  document.fonts&&document.fonts.ready.then(()=>{const c=rot.querySelector('.is-in');if(c)measure(c)});
+  const prev=window.onLangChange;
+  window.onLangChange=l=>{if(prev)prev(l);lang=l==='en'?'en':'pt';show(words[lang][i],false)};
+})();
