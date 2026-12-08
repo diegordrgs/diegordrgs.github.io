@@ -76,12 +76,12 @@ if(canvas){
     rot.appendChild(next);
     if(!animate||reduce){rot.querySelectorAll('.ht-rotator-word').forEach(w=>w!==next&&w.remove());next.classList.add('is-in');return}
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      if(cur){cur.classList.remove('is-in');cur.classList.add('is-out');setTimeout(()=>cur.remove(),420)}
+      if(cur){cur.classList.remove('is-in');cur.classList.add('is-out');setTimeout(()=>cur.remove(),320)}
       next.classList.add('is-in');
     }));
   }
   reserve();show(words[lang][0],false);
-  setInterval(()=>{i=(i+1)%words[lang].length;show(words[lang][i],true)},1600);
+  setInterval(()=>{i=(i+1)%words[lang].length;show(words[lang][i],true)},800);
   document.fonts&&document.fonts.ready.then(reserve);
   const prev=window.onLangChange;
   window.onLangChange=l=>{if(prev)prev(l);lang=l==='en'?'en':'pt';reserve();show(words[lang][i],false)};
