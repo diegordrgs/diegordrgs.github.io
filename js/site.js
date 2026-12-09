@@ -23,21 +23,6 @@
 })();
 
 (function(){
-  const menuToggle=document.getElementById('menuToggle');
-  const menuClose=document.getElementById('menuClose');
-  const mobileMenu=document.getElementById('mobileMenu');
-  if(!menuToggle||!mobileMenu)return;
-  const breakpoint=parseInt(mobileMenu.dataset.breakpoint||'640',10);
-  function openMenu(){mobileMenu.classList.add('open');menuToggle.setAttribute('aria-expanded','true');document.body.style.overflow='hidden'}
-  function closeMenu(){mobileMenu.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');document.body.style.overflow=''}
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
-  menuToggle.addEventListener('click',openMenu);
-  if(menuClose)menuClose.addEventListener('click',closeMenu);
-  mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
-  window.addEventListener('resize',()=>{if(window.innerWidth>breakpoint)closeMenu()});
-})();
-
-(function(){
   function applyLang(lang){
     document.documentElement.lang=lang;
     document.querySelectorAll('[data-en]').forEach(el=>{
