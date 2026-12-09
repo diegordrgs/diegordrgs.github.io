@@ -59,7 +59,6 @@
 .pf-work{padding:32px 0 88px}
 .pf-work-header{display:flex;align-items:baseline;justify-content:space-between;margin:16px 0 32px}
 .pf-work-title{margin:0;display:flex;align-items:center;gap:.2em;font-size:clamp(30px,4.6vw,58px);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:var(--text-strong)}
-.pf-work-arrow{width:.82em;height:.82em;flex:none}
 #work{scroll-margin-top:24px}
 .pf-work-more{font-size:13px;color:var(--text-secondary);text-decoration:none;transition:color .2s;cursor:none}
 .pf-work-more:hover{color:var(--text)}
