@@ -60,7 +60,6 @@
 /* TOOL CARDS */
 .tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}
 .tool-card{background:var(--surface);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
-.tool-card--past{opacity:.7}
 .tool-name{font-family:'Host Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--text-strong)}
 .tool-label{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
 .tool-uses{font-size:13px;font-weight:400;line-height:1.6;color:var(--text-body-alt)}
@@ -112,3 +111,6 @@
   .pm-tool--claude{--x:50%;--y:46%}
   .pm-tool--figma{--x:84%;--y:39%}
 }
+.tool-name{display:flex;align-items:center;gap:10px}
+.tool-logo{width:28px;height:28px;object-fit:contain;flex-shrink:0}
+[data-theme="dark"] .tool-logo[src$="chatgpt.svg"]{filter:invert(1)}
