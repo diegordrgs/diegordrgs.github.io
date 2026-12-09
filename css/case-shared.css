@@ -84,3 +84,4 @@
 }
 @media (max-width:720px){.sec-pill{bottom:calc(84px + env(safe-area-inset-bottom))}}
 @media (prefers-reduced-motion:reduce){.sec-pill,.sec-sheet,.sec-scrim{transition:none}}
+@media (max-width:720px){.case-sidebar{display:none}}
