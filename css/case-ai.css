@@ -61,3 +61,6 @@
   .stat-grid{grid-template-columns:1fr}
   .process-strip{grid-template-columns:1fr}
 }
+.tool-name{display:flex;align-items:center;gap:10px}
+.tool-logo{width:28px;height:28px;object-fit:contain;flex-shrink:0}
+[data-theme="dark"] .tool-logo[src$="chatgpt.svg"]{filter:invert(1)}

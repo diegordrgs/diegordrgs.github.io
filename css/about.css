@@ -65,3 +65,7 @@
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 
+.ab-tools{list-style:none;margin:32px 0 0;padding:0 var(--ab-inset);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;max-width:720px}
+.ab-tool{display:flex;align-items:center;gap:16px;font-size:20px;font-weight:500;letter-spacing:-.01em}
+.ab-tool img{width:32px;height:32px;object-fit:contain;flex-shrink:0}
+[data-theme="dark"] .ab-tool img[src$="chatgpt.svg"]{filter:invert(1)}
