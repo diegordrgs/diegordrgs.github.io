@@ -114,3 +114,8 @@
 .tool-name{display:flex;align-items:center;gap:10px}
 .tool-logo{width:28px;height:28px;object-fit:contain;flex-shrink:0}
 [data-theme="dark"] .tool-logo[src$="chatgpt.svg"]{filter:invert(1)}
+
+/* CASE MEDIA (images / videos) */
+.ai-media{margin:28px 0}
+.ai-img{display:block;width:100%;height:auto;border-radius:12px;background:var(--surface)}
+html[lang="en"] .ai-img--pt,html:not([lang="en"]) .ai-img--en{display:none}

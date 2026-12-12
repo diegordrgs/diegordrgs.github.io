@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="css/style.css?v=12">
   <link rel="stylesheet" href="css/case-shared.css?v=12">
   <link rel="stylesheet" href="css/case-somos.css?v=12">
-  <link rel="stylesheet" href="css/case-ai.css?v=15">
+  <link rel="stylesheet" href="css/case-ai.css?v=16">
   <link rel="stylesheet" href="css/chrome.css?v=12">
 </head>
 <body id="top">
@@ -148,11 +148,10 @@
         <p data-en="In research, the biggest gain is in <strong>data analysis</strong>. With Claude Code I summarize interviews, find recurring patterns and pull data straight from spreadsheets — work that I used to do manually and that took me a few hours.">Em pesquisa, o maior ganho está na <strong>análise de dados</strong>, tanto de pesquisas quanto de dados internos. Hoje eu resumo entrevistas e encontro padrões recorrentes direto de planilhas ou de transcrições. O que antes me levava pelo menos algumas horas, hoje leva facilmente menos da metade do tempo.</p>
         <p data-en="It also helps me turn findings into <strong>quick reports</strong> and write business rules in a much more organized way, which makes handoff to PMs and developers clearer.">Também me ajuda a compartilhar descobertas com o time. Crio <strong>relatórios automatizados</strong>, todos seguindo um padrão já estabelecido no projeto, e assim a empresa toda fica a par dos insights. Isso deixa o alinhamento com PMs, pessoas de negócio e desenvolvedores mais claro.</p>
       </div>
-      <div class="img-placeholder">
-        <span data-en="Image suggestion">Sugestão de imagem</span>
-        <small data-en="Screenshot of a research synthesis made with Claude (anonymized): raw spreadsheet → clustered insights / report">Print de uma síntese de pesquisa feita com o Claude (anonimizada): planilha bruta → insights agrupados / relatório</small>
-      </div>
-      <div class="todo-note" data-en="<strong>To fill in</strong> A real example: which study, how much data (e.g. 12 interviews, 800 spreadsheet rows), which insight came out of it and what decision it led to. Also worth one line on how you validate the AI output and handle sensitive data."><strong>A preencher</strong> Um exemplo real: qual estudo, quanto dado (ex.: 12 entrevistas, 800 linhas de planilha), qual insight saiu dali e que decisão ele gerou. Vale também uma linha sobre como você valida o que a IA entrega e como lida com dados sensíveis.</div>
+      <figure class="ai-media">
+        <img class="ai-img ai-img--pt" src="images/ai/pesquisa-fluxo-pt.webp" width="2400" height="1200" alt="Fluxo de pesquisa com o Claude: da elaboração de hipóteses e roteiro ao match com as hipóteses anteriores, passando pela pesquisa em campo e pelo report" loading="lazy">
+        <img class="ai-img ai-img--en" src="images/ai/pesquisa-fluxo-en.webp" width="2400" height="1200" alt="Research flow with Claude: from hypotheses and research script to the match against the original hypotheses, through field research and the report" loading="lazy">
+      </figure>
     </section>
     <!-- PROTOTIPAÇÃO -->
     <section class="case-section" id="prototipacao">
@@ -162,15 +161,13 @@
         <p data-en="Many interfaces can only really be tested with a <strong>live prototype</strong>: filters, tables, states, real interactions. Building that in Figma — creating screens and wiring flows — took hours. With Claude Code I turn ideas into navigable prototypes very quickly.">Muitas interfaces só podem ser testadas de verdade com um <strong>protótipo funcional</strong>: filtros, tabelas, estados, interações reais. Construir isso no Figma levava horas, mesmo eu sendo um amante de UI e do trabalho mão na massa. Refinar cada tela e conectar tudo para criar um protótipo realmente funcional demorava muito. Agora, com o agente de IA do Figma, automatizo esse trabalho e crio essas ideias em minutos. Dependendo da ideia, do prazo ou do projeto, também uso o Claude Code para a mesma finalidade.</p>
         <p data-en="I use it to validate concepts and experiment with interactions, starting from two different places:">Uso para validar conceitos e experimentar interações, partindo de um design que já existe no Figma ou do zero.</p>
       </div>
-      <div class="img-placeholder img-placeholder--tall">
-        <span data-en="Video / GIF suggestion">Sugestão de vídeo / GIF</span>
-        <small data-en="Screen recording of a prototype made with Claude Code in use — ideally side by side with the prompt or the original Figma">Gravação de tela de um protótipo feito com Claude Code sendo navegado — idealmente lado a lado com o prompt ou com o Figma original</small>
-      </div>
+      <figure class="ai-media">
+        <img class="ai-img" src="images/ai/prototipo-busca.webp" width="2000" height="1178" alt="Protótipo interativo de busca com autocomplete criado com o Claude, ao lado da conversa que o gerou" loading="lazy">
+      </figure>
       <div class="section-body">
         <p data-en="Before Claude, I used <strong>Lovable</strong> for the same purpose. [What made you switch?]">Antes do Claude, eu usava o <strong>Lovable</strong> com o mesmo objetivo. Hoje, como a empresa consolidou tudo no Claude, deixei de usar essa ferramenta.</p>
       </div>
       <p class="case-statement" data-en="AI still can't build complete B2B interfaces. But getting 50–60% of an interface done is already a huge productivity boost.">A IA ainda não consegue criar interfaces B2B completas: são muitas regras de negócio e detalhes. Mas chegar a 50–60% de uma interface já é um ganho enorme de produtividade.</p>
-      <div class="todo-note" data-en="<strong>To fill in</strong> One concrete prototype: what concept it tested, how long it took vs. the Figma way, who saw it (users? stakeholders?) and what changed after the test. Also: why did you move from Lovable to Claude Code?"><strong>A preencher</strong> Um protótipo concreto: que conceito testou, quanto tempo levou vs. o jeito no Figma, quem viu (usuários? stakeholders?) e o que mudou depois do teste. E também: por que você migrou do Lovable para o Claude Code?</div>
     </section>
     <!-- FIGMA AI -->
     <section class="case-section" id="figma-ai">
@@ -179,18 +176,16 @@
       <div class="section-body">
         <p data-en="My product is a marketplace. I often need to design and present screens with <strong>dozens of products</strong> — each with name, code, photo, lab, price and other details. Filling all of that by hand was extremely tedious. With Figma AI, I populate tables and cards with realistic content in seconds.">Meu produto hoje é um marketplace. Quando crio e testo telas com usuários, e até com o time, é importante que o conteúdo seja realista. Nomes de clientes, produtos e fotos precisam parecer reais; do contrário, as pessoas se perdem nos detalhes e não focam no produto em si. Preencher tudo isso na mão era extremamente maçante. Hoje, com a IA do Figma, preencho tabelas e cards com <strong>conteúdo realista em segundos</strong>. Posso inclusive conectar ao MCP da empresa e popular o conteúdo para um cliente específico.</p>
       </div>
-      <div class="img-placeholder">
-        <span data-en="Image suggestion — before / after">Sugestão de imagem — antes / depois</span>
-        <small data-en="The same product table: with repeated placeholder content (“Product name”) vs. populated with Figma AI">A mesma tabela de produtos: com conteúdo repetido (“Nome do produto”) vs. populada com a IA do Figma</small>
-      </div>
+      <figure class="ai-media">
+        <video class="ai-img" src="images/ai/figma-conteudo-realista.mp4" poster="images/ai/figma-conteudo-realista-poster.webp" width="1440" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Agente de IA do Figma preenchendo categorias de produtos com conteúdo realista"></video>
+      </figure>
       <div class="section-body">
         <p data-en="I also use it to create <strong>explorations of the same interface</strong> — quick variations that help me diverge before choosing a direction.">Também uso para criar <strong>explorações de uma mesma interface</strong>: variações rápidas que me ajudam a explorar outras ideias antes de escolher um caminho final.</p>
         <p data-en="When it comes to working with our <strong>own design system and components</strong>, Figma handles the integration better. I've tried Claude Code for that, but Figma still wins at this point.">Na hora de trabalhar com o <strong>design system próprio e seus componentes</strong>, o Figma se sai melhor na integração. Já usei o Claude Code e o Claude Design para isso, mas o Figma funcionou melhor no meu contexto.</p>
       </div>
-      <div class="img-placeholder">
-        <span data-en="Image suggestion">Sugestão de imagem</span>
-        <small data-en="3–4 explorations of the same screen generated with Figma AI, side by side">3–4 explorações da mesma tela geradas com a IA do Figma, lado a lado</small>
-      </div>
+      <figure class="ai-media">
+        <video class="ai-img" src="images/ai/figma-exploracoes-card.mp4" poster="images/ai/figma-exploracoes-card-poster.webp" width="1440" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Explorações horizontais de um card de produto geradas no Figma"></video>
+      </figure>
     </section>
     <!-- ESCALA -->
     <section class="case-section" id="escala">
@@ -200,10 +195,9 @@
         <p>Quando a empresa toda começou a usar o Claude para criar apresentações, dashboards, landing pages e até produtos internos, surgiu um problema: tudo o que era criado tinha uma cara diferente. Para ajudar o time, criei uma <strong>skill simples com as diretrizes de identidade visual da empresa</strong>: tom de voz, cores, alguns componentes básicos e até dark mode.</p>
         <p data-en="The gain stopped being only mine. I created a <strong>Claude Code skill that encodes our brand identity</strong>, so anyone in the company can create presentations, landing pages, dashboards and other materials that already follow the visual guidelines — without needing a designer for every request.">Agora, seja um desenvolvedor criando uma ferramenta interna, alguém do marketing criando uma landing page para uma campanha ou o time comercial montando uma apresentação para um cliente, todos esses materiais seguem as diretrizes da marca, sem depender de um designer para cada pedido.</p>
       </div>
-      <div class="img-placeholder">
-        <span data-en="Image suggestion">Sugestão de imagem</span>
-        <small data-en="Grid of materials created by different people using the skill (deck, LP, dashboard) — shows consistency at scale">Grid de materiais criados por pessoas diferentes usando a skill (deck, LP, dashboard) — mostra consistência em escala</small>
-      </div>
+      <figure class="ai-media">
+        <img class="ai-img" src="images/ai/skill-marca.webp" width="2000" height="1000" alt="Skill de identidade visual criada a partir do guia de UI da empresa e ativada para todos os projetos" loading="lazy">
+      </figure>
     </section>
     <!-- IMPACTO -->
     <section class="case-section" id="impacto">
