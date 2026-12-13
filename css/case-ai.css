@@ -119,3 +119,9 @@
 .ai-media{margin:28px 0}
 .ai-img{display:block;width:100%;height:auto;border-radius:12px;background:var(--surface)}
 html[lang="en"] .ai-img--pt,html:not([lang="en"]) .ai-img--en{display:none}
+
+/* HERO CAROUSEL — case images (reuses .hero-carousel from case-somos.css) */
+.ai-hero{aspect-ratio:2/1}
+.ai-hero .hero-slide>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.ai-closing{margin-top:24px;font-size:14px;line-height:1.6;color:var(--text-muted);font-style:italic}
+.ai-hero .case-hero-badge{background:rgba(0,0,0,.06);border-color:rgba(0,0,0,.1);color:#444}
