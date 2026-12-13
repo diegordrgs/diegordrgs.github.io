@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="css/style.css?v=12">
   <link rel="stylesheet" href="css/case-shared.css?v=12">
   <link rel="stylesheet" href="css/case-somos.css?v=12">
-  <link rel="stylesheet" href="css/case-ai.css?v=16">
+  <link rel="stylesheet" href="css/case-ai.css?v=17">
   <link rel="stylesheet" href="css/chrome.css?v=12">
 </head>
 <body id="top">
@@ -80,12 +80,23 @@
     <p class="case-eyebrow" data-en="AI · Process · Product Design">IA · Processo · Design de Produto</p>
     <h1 class="case-title" data-en="Using AI as a Designer: from hours to minutes">Como a IA acelerou meu processo de design em mais de 50%</h1>
 
-    <div class="case-hero" style="background:radial-gradient(120% 90% at 20% 15%,#7d8cff 0%,#1F3BFF 45%,#0b1a8f 100%)">
+    <div class="case-hero hero-carousel ai-hero" aria-roledescription="carousel" aria-label="Usando IA como designer">
       <span class="case-hero-badge" data-en="Case Study">Case</span>
-      <div class="case-hero-inner">
-        <p>Using AI as a Designer</p>
-        <span data-en="Hero suggestion: a collage of a Claude Code prototype + a Figma screen populated with AI">Sugestão de hero: colagem de um protótipo feito no Claude Code + uma tela do Figma populada com IA</span>
+      <div class="hero-track">
+        <div class="hero-slide is-active" style="background:#F7F6F0">
+          <img class="ai-img--pt" src="images/ai/pesquisa-fluxo-pt.webp" alt="Fluxo de pesquisa com o Claude, da hipótese ao insight">
+          <img class="ai-img--en" src="images/ai/pesquisa-fluxo-en.webp" alt="Research flow with Claude, from hypothesis to insight">
+        </div>
+        <div class="hero-slide" style="background:#F1F0EC">
+          <img src="images/ai/prototipo-busca.webp" alt="Protótipo interativo de busca com autocomplete criado com o Claude" loading="lazy">
+        </div>
+        <div class="hero-slide" style="background:#F8D9C6">
+          <img src="images/ai/skill-marca.webp" alt="Skill de identidade visual usada pela empresa toda" loading="lazy">
+        </div>
       </div>
+      <button class="carousel-btn carousel-prev" type="button" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="carousel-btn carousel-next" type="button" aria-label="Próxima"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+      <div class="carousel-dots"></div>
     </div>
 
     <div class="case-meta">
@@ -204,17 +215,15 @@
       <p class="section-tag" data-en="Impact">Impacto</p>
       <h2 class="section-title" data-en="What changed">O que mudou</h2>
       <div class="stat-grid">
-        <div class="stat-item"><p class="stat-value" data-en="hours → min">horas → min</p><p class="stat-label" data-en="Research analysis">Análise de pesquisa</p></div>
-        <div class="stat-item"><p class="stat-value">50–60%</p><p class="stat-label" data-en="Of a B2B interface generated">De uma interface B2B gerada</p></div>
-        <div class="stat-item"><p class="stat-value">[X]</p><p class="stat-label" data-en="People using the skill">Pessoas usando a skill</p></div>
+        <div class="stat-item"><p class="stat-value" data-en="Hours → min">Horas → min</p><p class="stat-label" data-en="Research analysis">Análise de pesquisa</p></div>
+        <div class="stat-item"><p class="stat-value">50–60%</p><p class="stat-label" data-en="Of the interface automated">De interface automatizada</p></div>
+        <div class="stat-item"><p class="stat-value">+30</p><p class="stat-label" data-en="People using the skill">Pessoas usando a skill</p></div>
       </div>
       <div class="outcome-list">
         <div class="outcome-item"><span class="outcome-check">✓</span><span class="outcome-text" data-en="More time for the problem, less for repetitive work">Mais tempo para o problema, menos para trabalho repetitivo</span></div>
         <div class="outcome-item"><span class="outcome-check">✓</span><span class="outcome-text" data-en="Concepts validated with live prototypes much earlier">Conceitos validados com protótipos vivos muito mais cedo</span></div>
         <div class="outcome-item"><span class="outcome-check">✓</span><span class="outcome-text" data-en="Brand-consistent materials made by anyone in the company">Materiais consistentes com a marca feitos por qualquer pessoa da empresa</span></div>
       </div>
-
-      <div class="todo-note" data-en="<strong>To fill in</strong> Real numbers wherever possible: number of skill users, prototypes built, average time per task before/after. Even estimates (“~3h → ~15min”) are stronger than “hours → minutes”."><strong>A preencher</strong> Números reais onde for possível: quantidade de pessoas usando a skill, protótipos criados, tempo médio por tarefa antes/depois. Mesmo estimativas (“~3h → ~15min”) são mais fortes que “horas → minutos”.</div>
     </section>
 
     <!-- LIMITES -->
@@ -235,6 +244,7 @@
           <p class="learning-text"><strong>Cuidado com a quantidade gigante de ferramentas novas.</strong> Toda semana surgem novos “melhores jeitos” de fazer algo, uma nova skill que promete ser ainda melhor ou um agente que promete fazer tudo por você. Com o tempo, você aprende que quantidade não é necessariamente qualidade e que não precisa usar tudo o que o mundo tem à disposição. Gosto de explorar e testar, mas sempre controlando a ansiedade.</p>
         </div>
       </div>
+      <p class="ai-closing" data-en="This case will probably be outdated soon, since every week brings improvements to how I use AI day to day.">Esse case provavelmente ficará desatualizado em pouco tempo, já que toda semana surgem melhorias no meu uso de IA no dia a dia.</p>
     </section>
     <hr class="case-divider">
 
